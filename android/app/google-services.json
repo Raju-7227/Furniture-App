@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "223033194707",
+    "project_id": "testingnoti-4c380",
+    "storage_bucket": "testingnoti-4c380.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223033194707:android:4b5e8f9dbe0f9215c5bc26",
+        "android_client_info": {
+          "package_name": "com.myfirstapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD838GW3r2BX62IhFwnvwuC9-4W2NUu8_Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
